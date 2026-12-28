@@ -1,14 +1,11 @@
 <div align="center">
 
-<!-- Calibrated Hero Name Banner (Zero Wave Clipping) -->
-<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0F172A,100:0284C7&height=225&section=header&text=Muhammad%20Daniyal&fontSize=44&fontColor=38BDF8&fontAlignY=35&desc=Founder%20%40%20Zyphuel%20%E2%80%A2%20Full-Stack%20%26%20MERN%20Architect%20%E2%80%A2%20Mobile%2C%20AI%20%26%203D%20Builder&descAlignY=58&descSize=15&descColor=E2E8F0&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0F172A,100:0284C7&height=225&section=header&text=Muhammad%20Daniyal&fontSize=44&fontColor=38BDF8&fontAlignY=35&desc=Founder%20%40%20Zyphuel%20%E2%80%A2%20Full-Stack%20%26%20MERN%20Architect%20%E2%80%A2%20Mobile%2C%20AI%20%26%203D%20Builder&descAlignY=58&descSize=15&descColor=E2E8F0&animation=fadeIn)" alt="Muhammad Daniyal Banner" />
-
-<!-- Calibrated Typing SVG (No Right-Edge Clipping) -->
-<a href="[https://mdkworks.online](https://mdkworks.online)">
-  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&height=42&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Founder+%40+Zyphuel+%E2%80%94+Fuel,+LPG+%26+Water+Delivery;Full-Stack+MERN+%26+Next.js+Architect+%E2%80%A2+SaaS+Systems;Cross-Platform+Mobile+(React+Native+%26+Flutter);AI+Automation,+3D+WebGL,+Game+Engines+%26+UI/UX](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&height=42&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Founder+%40+Zyphuel+%E2%80%94+Fuel,+LPG+%26+Water+Delivery;Full-Stack+MERN+%26+Next.js+Architect+%E2%80%A2+SaaS+Systems;Cross-Platform+Mobile+(React+Native+%26+Flutter);AI+Automation,+3D+WebGL,+Game+Engines+%26+UI/UX)" alt="Muhammad Daniyal Roles" />
+<!-- Self-Hosted Real-Time Hero Banner (Zero Third-Party Downtime) -->
+<a href="[https://github.com/daniyal44](https://github.com/daniyal44)">
+  <img width="100%" src="./assets/hero-banner.svg" alt="Muhammad Daniyal Banner" />
 </a>
 
-<br/>
+<br/><br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mdkworks.online-0B1120?style=for-the-badge&logo=google-chrome&logoColor=38BDF8)](https://mdkworks.online)
 [![Zyphuel](https://img.shields.io/badge/Startup-Zyphuel-F97316?style=for-the-badge&logo=rocket&logoColor=white)](https://zyphuel.netlify.app)
@@ -22,108 +19,107 @@
 
 ## 💫 Executive Overview
 
-I'm **Muhammad Daniyal** — a multi-disciplinary **Full-Stack Architect, SaaS Founder, Mobile Engineer, and 3D/Game Creator** based in **Lahore, Pakistan 🇵🇰**. I design, engineer, and ship end-to-end digital products—from REST/WebSocket backends and mobile delivery apps to AI-search-optimized web platforms and interactive 3D/game experiences.
+I'm **Muhammad Daniyal** — a multi-disciplinary **Full-Stack Architect, SaaS Founder, Mobile Engineer, and 3D/Game Creator** based in **Lahore, Pakistan 🇵🇰**. I design, build, and scale complete digital ecosystems—from backend APIs and real-time logistics platforms to interactive 3D WebGL experiences and SEO/AEO/GEO-engineered web apps.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚙️ System Architecture & Backend APIs</h4>
-      Production REST & WebSocket services built with <b>Node.js, Python (FastAPI/Flask), Rust & Laravel</b>—engineered with RBAC security, JWT auth, and multi-database sync across MongoDB, PostgreSQL, and Firebase.
+      <h4>⚙️ System Architecture &amp; Backend APIs</h4>
+      Production REST &amp; WebSocket services built with <b>Node.js, Python (FastAPI/Flask), Rust &amp; Laravel</b>—focused on RBAC security, JWT auth, and multi-database sync (MongoDB, PostgreSQL, Firebase).
     </td>
     <td width="50%" valign="top">
-      <h4>⚡ Frontend, Performance & Technical SEO/AEO/GEO</h4>
-      Conversion-driven <b>Next.js, React & TypeScript</b> interfaces engineered for strong Core Web Vitals, SSR/ISR rendering, Schema.org structured data, and AI-search visibility.
+      <h4>⚡ Frontend, Performance &amp; Technical SEO/AEO/GEO</h4>
+      Conversion-driven <b>Next.js, React &amp; TypeScript</b> interfaces engineered for strong Core Web Vitals, SSR/ISR rendering, Schema.org structured data, and AI-search discoverability.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>📱 Cross-Platform Mobile & Live Dispatch</h4>
-      Customer and Rider mobile apps built with <b>React Native, Expo & Flutter</b> featuring Google Maps ordering workflows, real-time Firestore sync, and offline-resilient state management.
+      <h4>📱 Cross-Platform Mobile &amp; Live Dispatch</h4>
+      Customer and Rider mobile apps in <b>React Native, Expo &amp; Flutter</b> with Google Maps ordering flows, real-time status updates, and resilient state management.
     </td>
     <td width="50%" valign="top">
-      <h4>🎮 AI Automation, 3D WebGL & Game Dev</h4>
-      End-to-end interactive experiences and data workflows spanning <b>TensorFlow, Pandas, Three.js, WebGL, Unreal Engine, Unity, Godot, Blender & Figma</b>.
+      <h4>🎮 AI Automation, 3D WebGL &amp; Game Dev</h4>
+      End-to-end interactive experiences and data workflows spanning <b>TensorFlow, Pandas, Three.js, Unity, Unreal Engine, Godot, Blender &amp; Figma</b>.
     </td>
   </tr>
 </table>
 
 ---
 
-## 🏗️ Flagship Products & Separate Brand Ecosystems
+## 🏗️ Flagship Products &amp; Separate Brand Ecosystems
 
-| Product / Brand | Role & Scope | Core Architecture | Live / Repo |
+| Product / Brand | Role &amp; Scope | Core Stack | Live / Source |
 | :--- | :--- | :--- | :--- |
-| **Zyphuel** | **Founder** — On-demand petrol, diesel, high-octane, LPG cylinder & water delivery platform serving Lahore with Customer + Rider workflows. | `Next.js` `React Native` `Flutter` `Firebase` `Node.js` `MongoDB` | [zyphuel.netlify.app](https://zyphuel.netlify.app) |
-| **CedarClick Digital** | **Lead Full-Stack Engineer** — Digital marketing & SEO/AEO/GEO agency web platform engineered for speed and technical search visibility. | `React` `Next.js` `TypeScript` `Tailwind CSS` | [cedarclick.netlify.app](https://cedarclick.netlify.app) • [Repo](https://github.com/daniyal44/CedarClick-Digital) |
-| **LeadTools** | **Creator** — Multi-tool web utility suite built with international SEO, AEO & GEO optimization. | `React` `Next.js` `TypeScript` `Tailwind CSS` | [leadtools.netlify.app](https://leadtools.netlify.app) • [Repo](https://github.com/daniyal44/Tools_wesbite) |
-| **Zevylo** | **Creator** — Structured AI tools directory organized from provider to product with clean technical SEO taxonomy. | `Next.js` `TypeScript` `Tailwind CSS` | [zevylo.netlify.app](https://zevylo.netlify.app) |
-| **ItxMDK & URL Shortener** | **Creator** — AI automation workflows & high-throughput link management app (`2,000+` unique links/mo reported). | `Next.js` `TypeScript` `Tailwind CSS` `REST API` | [mdkworks.online](https://mdkworks.online) • [mdkworks.netlify.app](https://mdkworks.netlify.app) |
-| **WorkMDK / GetYourOwnResume** | **Creator** — Interactive ATS-friendly resume builders with live preview, templates, and export. | `React.js` `JavaScript` `CSS3` `Netlify` | [workmdk.netlify.app](https://workmdk.netlify.app) • [getyourownresume.netlify.app](https://getyourownresume.netlify.app) |
+| **Zyphuel** | **Founder** — On-demand fuel, sealed LPG &amp; water delivery startup in Lahore with Customer + Rider apps and live tracking. | `Next.js` `React Native` `Flutter` `Firebase` `Node.js` `MongoDB` | [zyphuel.netlify.app](https://zyphuel.netlify.app) |
+| **CedarClick Digital** | **Lead Full-Stack Engineer** — Digital marketing &amp; technical SEO/AEO/GEO agency web platform. | `React` `Next.js` `TypeScript` `Tailwind CSS` | [cedarclick.netlify.app](https://cedarclick.netlify.app) • [Repo](https://github.com/daniyal44/CedarClick-Digital) |
+| **Zevylo** | **Creator** — Structured AI tools directory organized from Company to Product for clean search discovery. | `Next.js` `TypeScript` `Tailwind CSS` | [zevylo.netlify.app](https://zevylo.netlify.app) |
+| **ItxMDK &amp; URL Shortener** | **Creator** — AI automation workflows &amp; custom link management tool (`2,000+` links/mo target scale, user-reported). | `Next.js` `TypeScript` `Tailwind CSS` `REST API` | [mdkworks.online](https://mdkworks.online) • [mdkworks.netlify.app](https://mdkworks.netlify.app) |
+| **WorkMDK / GetYourOwnResume** | **Creator** — Dynamic resume builder web apps with structured ATS-ready layouts and instant export. | `React.js` `JavaScript` `CSS3` `Netlify` | [workmdk.netlify.app](https://workmdk.netlify.app) • [getyourownresume.netlify.app](https://getyourownresume.netlify.app) |
 
 ---
 
-## 🔄 Live Auto-Synced GitHub Repositories
-
-<!-- SYNC_TIME:START -->Run the `Sync Real-Time GitHub Profile` workflow once to populate live timestamps.<!-- SYNC_TIME:END -->
-
-<!-- LIVE_REPOS:START -->
-| Repository | Description | Primary Language | Stars | Forks | Last Pushed |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| _Auto-populated by GitHub Actions_ | Trigger `profile-sync.yml` to fetch real-time repos | `—` | `—` | `—` | `—` |
-<!-- LIVE_REPOS:END -->
-
----
-
-## 📊 Real-Time GitHub Telemetry, Account Age & Activity
-
-> 100% self-hosted SVGs committed directly into `./profile/` via GitHub Actions — zero Vercel downtime, zero rate-limit errors.
-
-<div align="center">
-
-<!-- Live GitHub Account Age + 31-Day Contribution Area Graph + 52-Week Heatmap -->
-<img width="100%" src="./profile/account-age-and-activity.svg" alt="GitHub Account Age, 31-Day Activity Graph and 52-Week Heatmap" />
-
-<br/><br/>
+## 📊 Real-Time GitHub Engineering Telemetry (Self-Hosted)
 
 <table align="center">
   <tr>
     <td width="50%" align="center">
-      <img src="./profile/stats.svg" alt="GitHub Stats" />
+      <img src="./assets/stats.svg" alt="GitHub Stats" />
     </td>
     <td width="50%" align="center">
-      <img src="./profile/top-langs.svg" alt="Top Languages" />
+      <img src="./assets/top-langs.svg" alt="Top Languages" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="./profile/streak.svg" alt="GitHub Streak" />
+      <img width="100%" src="./assets/streak.svg" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
 
-<br/>
+<div align="center">
 
-<!-- Live Self-Generated 4x2 Trophies Grid -->
-<img width="100%" src="./profile/trophies.svg" alt="GitHub Live Milestone Trophies" />
+<!-- GitHub Account Age & Yearly Contribution History Graph -->
+<img width="100%" src="./assets/account-age.svg" alt="GitHub Account Age and Yearly Contributions" />
 
 <br/><br/>
 
-<!-- Live Animated Contribution Snake -->
-<img width="100%" src="./profile/github-snake-dark.svg" alt="GitHub Contribution Snake" />
+<!-- Real-Time 31-Day Contribution Activity Area Graph -->
+<img width="100%" src="./assets/activity-graph.svg" alt="Contribution Activity Graph" />
+
+<br/><br/>
+
+<!-- Live GitHub Trophies (4x2 Vector Grid) -->
+<img width="100%" src="./assets/trophies.svg" alt="GitHub Trophies" />
 
 </div>
 
 ---
 
-## 💻 Multi-Domain Technical Arsenal (All 87 Tools & Ecosystem)
+## 📌 Real-Time Synced Repositories (Auto-Updated from GitHub API)
+
+<div align="center">
+  <img width="100%" src="./assets/top-repos.svg" alt="Top Synced Public Repositories" />
+</div>
+
+<br/>
+
+<!-- AUTO-REPOS:START -->
+| Repository | Description | Language | Stars | Forks | Last Updated |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| *Pending first sync* | Run **Sync Real-Time GitHub Profile SVGs** in Actions tab | — | — | — | — |
+<!-- AUTO-REPOS:END -->
+
+---
+
+## 💻 Multi-Domain Technical Arsenal (All 87 Tools &amp; Technologies)
 
 <table>
   <tr>
-    <th width="27%" align="left">Domain</th>
-    <th width="73%" align="left">Languages, Frameworks & Tooling</th>
+    <th width="26%" align="left">Engineering Domain</th>
+    <th width="74%" align="left">Production Stack &amp; Tooling</th>
   </tr>
   <tr>
-    <td><b>1️⃣ Languages & Core Shell</b></td>
+    <td><b>1️⃣ Languages &amp; Core Shell</b></td>
     <td>
       <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
@@ -142,7 +138,7 @@ I'm **Muhammad Daniyal** — a multi-disciplinary **Full-Stack Architect, SaaS F
     </td>
   </tr>
   <tr>
-    <td><b>2️⃣ Frontend, State & 3D Web</b></td>
+    <td><b>2️⃣ Frontend, State &amp; 3D Web</b></td>
     <td>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
@@ -159,7 +155,7 @@ I'm **Muhammad Daniyal** — a multi-disciplinary **Full-Stack Architect, SaaS F
       <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black" alt="Webpack" />
       <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" alt="jQuery" />
       <img src="https://img.shields.io/badge/WordPress-117AC9?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
-      <img src="https://img.shields.io/badge/Airbnb_Style-FF5A5F?style=flat-square&logo=airbnb&logoColor=white" alt="Airbnb Style" />
+      <img src="https://img.shields.io/badge/Airbnb_Style-FF5A5F?style=flat-square&logo=airbnb&logoColor=white" alt="Airbnb" />
     </td>
   </tr>
   <tr>
@@ -171,7 +167,7 @@ I'm **Muhammad Daniyal** — a multi-disciplinary **Full-Stack Architect, SaaS F
     </td>
   </tr>
   <tr>
-    <td><b>4️⃣ Backend, APIs & Real-Time</b></td>
+    <td><b>4️⃣ Backend, APIs &amp; Real-Time</b></td>
     <td>
       <img src="https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
       <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=61DAFB" alt="Express.js" />
@@ -189,7 +185,7 @@ I'm **Muhammad Daniyal** — a multi-disciplinary **Full-Stack Architect, SaaS F
     </td>
   </tr>
   <tr>
-    <td><b>5️⃣ Databases, ORMs & BaaS</b></td>
+    <td><b>5️⃣ Databases, ORMs &amp; BaaS</b></td>
     <td>
       <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
       <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -202,7 +198,7 @@ I'm **Muhammad Daniyal** — a multi-disciplinary **Full-Stack Architect, SaaS F
     </td>
   </tr>
   <tr>
-    <td><b>6️⃣ Cloud, DevOps & Workflow</b></td>
+    <td><b>6️⃣ Cloud, DevOps &amp; Ops</b></td>
     <td>
       <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" />
       <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
@@ -219,7 +215,7 @@ I'm **Muhammad Daniyal** — a multi-disciplinary **Full-Stack Architect, SaaS F
     </td>
   </tr>
   <tr>
-    <td><b>7️⃣ AI, Data, Web3 & IoT</b></td>
+    <td><b>7️⃣ AI, Data, Web3 &amp; IoT</b></td>
     <td>
       <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
       <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
@@ -230,7 +226,7 @@ I'm **Muhammad Daniyal** — a multi-disciplinary **Full-Stack Architect, SaaS F
     </td>
   </tr>
   <tr>
-    <td><b>8️⃣ Game Engines, 3D, Design & Distribution</b></td>
+    <td><b>8️⃣ Game Engines, 3D &amp; UI/UX</b></td>
     <td>
       <img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine" />
       <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity" />
@@ -253,11 +249,11 @@ I'm **Muhammad Daniyal** — a multi-disciplinary **Full-Stack Architect, SaaS F
 
 ---
 
-## 🌐 Connect, Community & Sponsorship
+## 🌐 Connect, Community &amp; Sponsorship
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-daniyal490/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/muhammad-daniyal490/](https://www.linkedin.com/in/muhammad-daniyal490/))
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@m.daniyalkhan490)
 [![Behance](https://img.shields.io/badge/Behance-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://behance.net/muhammakhan636)
 [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/itxmtk)
@@ -278,5 +274,5 @@ I'm **Muhammad Daniyal** — a multi-disciplinary **Full-Stack Architect, SaaS F
 
 </div>
 
-<!-- Footer Wave -->
-<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0F172A,100:0B1120&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0F172A,100:0B1120&height=110&section=footer)" alt="Footer Wave" />
+<!-- Self-Hosted Footer Wave -->
+<img width="100%" src="./assets/footer-wave.svg" alt="Footer Wave" />
